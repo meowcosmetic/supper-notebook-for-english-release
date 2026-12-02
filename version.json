@@ -1,9 +1,10 @@
 {
-  "version": "1.4.41",
-  "versionCode": 73,
-  "releaseDate": "2026-11-29",
-  "releaseNotes": "Bản cập nhật Super Notebook v1.4.41.",
-  "apkUrl": "https://raw.githubusercontent.com/meowcosmetic/supper-notebook-for-english-release/main/SuperNotebook-v1.4.41.apk",
-  "apkChecksumUrl": "https://raw.githubusercontent.com/meowcosmetic/supper-notebook-for-english-release/main/SuperNotebook-v1.4.41.apk.sha256",
+  "version": "1.4.42",
+  "versionCode": 74,
+  "releaseDate": "2026-12-02",
+  "releaseNotes": "Bản cập nhật Super Notebook v1.4.42.",
+  "apkUrl": "https://github.com/meowcosmetic/supper-notebook-for-english-release/releases/download/v1.4.42/SuperNotebook-v1.4.42.apk",
+  "fallbackApkUrl": "https://raw.githubusercontent.com/meowcosmetic/supper-notebook-for-english-release/main/SuperNotebook-v1.4.42.apk",
+  "apkChecksumUrl": "https://github.com/meowcosmetic/supper-notebook-for-english-release/releases/download/v1.4.42/SuperNotebook-v1.4.42.apk.sha256",
   "forceApkUpdate": true
 }
