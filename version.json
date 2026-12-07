@@ -1,10 +1,10 @@
 {
-  "version": "1.4.47",
-  "versionCode": 79,
-  "releaseDate": "2026-12-06",
-  "releaseNotes": "Bản cập nhật Super Notebook v1.4.47.",
-  "apkUrl": "https://github.com/meowcosmetic/supper-notebook-for-english-release/releases/download/v1.4.47/SuperNotebook-v1.4.47.apk",
-  "fallbackApkUrl": "https://raw.githubusercontent.com/meowcosmetic/supper-notebook-for-english-release/main/SuperNotebook-v1.4.47.apk",
-  "apkChecksumUrl": "https://github.com/meowcosmetic/supper-notebook-for-english-release/releases/download/v1.4.47/SuperNotebook-v1.4.47.apk.sha256",
+  "version": "1.4.48",
+  "versionCode": 80,
+  "releaseDate": "2026-12-07",
+  "releaseNotes": "Super Notebook v1.4.48: Học chủ động 5 phút (nối SRS) · Bản đồ trí nhớ 5 mức độ & dải chuỗi 7 ngày · Nghe tự động rảnh tay · Nâng cấp Flashcard 3D.",
+  "apkUrl": "https://github.com/meowcosmetic/supper-notebook-for-english-release/releases/download/v1.4.48/SuperNotebook-v1.4.48.apk",
+  "fallbackApkUrl": "https://raw.githubusercontent.com/meowcosmetic/supper-notebook-for-english-release/main/SuperNotebook-v1.4.48.apk",
+  "apkChecksumUrl": "https://github.com/meowcosmetic/supper-notebook-for-english-release/releases/download/v1.4.48/SuperNotebook-v1.4.48.apk.sha256",
   "forceApkUpdate": true
 }
